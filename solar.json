@@ -1,0 +1,10 @@
+[
+ {"id":"mercury","name":"Меркурий","type":"rocky","au":0.39,"radiusKm":2440,"temp":440,"press":0,"grav":0.38,"water":"ice","mag":true,"atm":"почти нет","color":"#9a9188"},
+ {"id":"venus","name":"Венера","type":"rocky","au":0.72,"radiusKm":6052,"temp":737,"press":92,"grav":0.9,"water":"none","mag":false,"atm":"CO₂ 96%","color":"#d9b27a"},
+ {"id":"earth","name":"Земля","type":"rocky","au":1,"radiusKm":6371,"temp":288,"press":1,"grav":1,"water":"liquid","mag":true,"atm":"N₂ 78%, O₂ 21%","color":"#2f6db5","spot":"#4c9a52"},
+ {"id":"mars","name":"Марс","type":"rocky","au":1.52,"radiusKm":3390,"temp":210,"press":0.006,"grav":0.38,"water":"ice","mag":false,"atm":"CO₂ 95%","color":"#b5603c"},
+ {"id":"jupiter","name":"Юпитер","type":"gas_giant","au":5.2,"radiusKm":69911,"temp":165,"press":1000,"grav":2.53,"water":"vapor","mag":true,"atm":"H₂, He","color":"#c8a27c"},
+ {"id":"saturn","name":"Сатурн","type":"gas_giant","au":9.58,"radiusKm":58232,"temp":134,"press":1000,"grav":1.07,"water":"vapor","mag":true,"atm":"H₂, He","color":"#dcc48e","rings":true},
+ {"id":"uranus","name":"Уран","type":"ice_giant","au":19.2,"radiusKm":25362,"temp":76,"press":1000,"grav":0.89,"water":"ice","mag":true,"atm":"H₂, He, CH₄","color":"#8fd3d9"},
+ {"id":"neptune","name":"Нептун","type":"ice_giant","au":30.05,"radiusKm":24622,"temp":72,"press":1000,"grav":1.14,"water":"ice","mag":true,"atm":"H₂, He, CH₄","color":"#4a6fd6"}
+]
